@@ -40,7 +40,6 @@ Design a "Mouse Master" that with be able to perform tasks like smooth clicking,
 
 
 
-
  
 PROBLEM DEFINITION 1.3
 Design a "Mouse Master" - a hands-free computer control system. The machine should be lightweight, with a maximum weight of less than 2 kg, and compact, fitting within dimensions of 1.5 ft × 1.5 ft × 1.5 ft. It must operate for at least 3 hours continuously and support essential functionalities such as smooth clicking (at least one click per second), scrolling in both directions, and text selection. The machine's construction should stay within a budget of Rs. 5000, with ongoing operational costs capped at Rs. 1000. Operational conditions should allow the machine to function in environments with temperatures between 12°C and 50°C. This innovative solution aims to reduce human effort while providing a reliable, efficient, and cost-effective tool for future applications.
