@@ -1,3 +1,26 @@
+
+# Task 1- Assign weights to the objectives
+Objectives | Weights
+-- | --
+Precision | 9
+Ease of use | 7
+Portability | 5
+Accessibility | 9
+Cost | 6
+
+# Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
+
+Design Objectives | Weights | Hand Tracking | Voice command | Face Tracking | Ring Controller
+-- | -- | -- | -- | -- | --
+Precision | 9 | + | - | - | DATUM
+Ease of use | 7 | + | + | - | DATUM
+Portability | 5 | - | - | - | DATUM
+Accessibility | 9 | + | + | + | DATUM
+Cost | 6 | + | + | + | DATUM
+Score(+) |   | 31 | 22 | 15 | 0
+Score (-) |   | 5 | 14 | 21 | 0
+Total |   | 26 | 6 | -6 | 0
+
 # Task 3 : Justification for the scores given
 
 Design No. | Objective | Score Allocated | Justification for the Score
