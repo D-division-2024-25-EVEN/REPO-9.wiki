@@ -1,3 +1,7 @@
+# 6.1
+![2D-1](https://github.com/user-attachments/assets/937e5e34-a6f7-4c96-9fe2-0872ddb434f6)
+![2D-2](https://github.com/user-attachments/assets/61c3ac39-6a35-4c18-aa08-20dcaecd93c2)
+
 # 6.2 3D Modelling
 ![Screenshot (151)](https://github.com/user-attachments/assets/cbb4cad6-4d77-4b29-ab94-aed725ffc61f)
 ![Screenshot (152)](https://github.com/user-attachments/assets/152bd2ba-ce89-4445-8c52-6e3b853002d3)
