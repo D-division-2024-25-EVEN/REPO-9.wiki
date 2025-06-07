@@ -1,17 +1,11 @@
 # 6.1
 
 # 6.2 3D Modelling
-![Screenshot (151)](https://github.com/user-attachments/assets/cbb4cad6-4d77-4b29-ab94-aed725ffc61f)
-![Screenshot (152)](https://github.com/user-attachments/assets/152bd2ba-ce89-4445-8c52-6e3b853002d3)
-![Screenshot (153)](https://github.com/user-attachments/assets/1b70219d-425b-4877-af71-fe8baf444a63)
-![Screenshot (154)](https://github.com/user-attachments/assets/c111d286-bfec-4931-88c7-bd8fc5fa3a6f)
-![Screenshot (155)](https://github.com/user-attachments/assets/ac0c5a00-f528-4832-94da-be04a4aca08f)
-![Screenshot (156)](https://github.com/user-attachments/assets/0b5130bf-cff5-41ef-8e3b-1fcefc93f722)
-![Screenshot (157)](https://github.com/user-attachments/assets/98ba8f5d-57a3-451c-a1a1-8d7b5cc13661)
-![Screenshot (158)](https://github.com/user-attachments/assets/a7868c2a-c2ec-4e2a-9322-f16dc357f6ca)
-![Screenshot (159)](https://github.com/user-attachments/assets/088182a4-037a-412e-9a19-7e35b15f935c)
-![Screenshot (160)](https://github.com/user-attachments/assets/c6c28b62-4493-4107-ad46-21455b7f982f)
-![Screenshot (161)](https://github.com/user-attachments/assets/200b51a6-6959-4f8b-a5a3-1a2834955df7)
+![Screenshot (167)](https://github.com/user-attachments/assets/625ffdc1-9ec4-4b1d-85e1-bd2f0d6cddc2)
+![Screenshot (168)](https://github.com/user-attachments/assets/81af1394-a391-461d-aa01-432f5ba5a3bf)
+![Screenshot (169)](https://github.com/user-attachments/assets/fdf1c7b7-e349-4020-b7ad-14254c1aaea7)
+![Screenshot (170)](https://github.com/user-attachments/assets/5e95f5ab-b8dd-4e27-9b30-f135ccb74eef)
+![Screenshot (171)](https://github.com/user-attachments/assets/33f9aa03-c2fa-47a1-95c3-3fec228c9bed)
 
 # 6.3 Circuit Diagram
 ![circuit](https://github.com/user-attachments/assets/8dbd1125-0fdd-422e-a9c4-b3f8b8692fc5)
