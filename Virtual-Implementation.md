@@ -2,6 +2,10 @@
 
 # 6.2 3D Modelling
 ![Screenshot (167)](https://github.com/user-attachments/assets/473ac0b6-1dbe-491f-8a33-d16446b895fd)
+![Screenshot (168)](https://github.com/user-attachments/assets/a9a64570-85af-473e-8065-12d0454646f6)
+![Screenshot (169)](https://github.com/user-attachments/assets/e1f3ab52-20b8-4732-9275-63efe86950e5)
+![Screenshot (170)](https://github.com/user-attachments/assets/ae23bee5-c7b9-49cd-bfb1-40097d5fa69f)
+![Screenshot (171)](https://github.com/user-attachments/assets/fa8ab392-4f30-437a-801d-95f6f50fe051)
 
 
 # 6.3 Circuit Diagram
