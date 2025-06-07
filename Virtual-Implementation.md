@@ -1,4 +1,5 @@
 # 6.1
+![Screenshot (173)](https://github.com/user-attachments/assets/e677277d-2486-401d-b693-3e3f6d87864a)
 
 # 6.2 3D Modelling
 ![Screenshot (167)](https://github.com/user-attachments/assets/473ac0b6-1dbe-491f-8a33-d16446b895fd)
