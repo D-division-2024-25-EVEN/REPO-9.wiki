@@ -1,4 +1,4 @@
-Calculation
+Embodied Energy Calculation
 --
 Sl. No. | Part | Length [cm] | Width [cm] | Height [cm] | Volume [cm^3] | Material used | Density [g/cm^3] | Mass [kg] | Unit Embodied Energy [MJ/kg]* | EE [MJ/kg]
 --|--|--|--|--|--|--|--|--|--|--
