@@ -1,3 +1,41 @@
+
+
+Motor Selection & Battery/Adapter Selection Calculation   [MSBS] [Actuator 1]
+--
+Sl. No. | Part | Length [cm] | Width [cm] | Height [cm] | Volume [cm^3] | Material used | Density [g/cm^3] | Mass [kg] | Force [N]** | Force [kg] | radius [cm] | Torque [kg-cm] | F.O.S. | Final Torque [kg-cm]
+--|--|--|--|--|--|--|--|--|--|--|--|--|--|--
+1 | Mouse holder-P1(2) | 11 | 0.3 | 2.5 | 8.25 | Acrylic | 1.18 | 0.0194 |
+2 | Mouse holder-P2(2) | 7 | 0.3 | 2.5 | 5.25 | Acrylic | 1.18 | 0.0122
+3 | stepper motor | 4 | 4 | 3 |   |   |   | 0.037
+4 | servo motor |   |   |   |   |   |   | 0.009
+5 | Mouse | 10 | 6 | 3.8 | 228 | ABS, metal |   | 0.15
+total |   |   |   |   |   |   |   | 0.2276| 1.338|   | 1.25 | 0.1705 | 2  |0.341 
+
+From earlier calculations:
+
+* Final Torque required = 0.341 kg·cm
+
+* Type of system = Horizontal pulley with friction
+
+* Application type = Light load (0.2276 kg), continuous
+
+
+
+The 28BYJ-48 stepper motor is a justified choice for this horizontal pulley application due to:
+
+* Torque capability (3.2 kg·cm > 0.341 kg·cm)
+
+* Fine control of movement
+
+* Low cost and ease of use
+
+* Matches system requirements (low load, low speed, precision)
+
+</body>
+
+</html>
+
+
 Embodied Energy Calculation
 --
 Sl. No. | Part | Length [cm] | Width [cm] | Height [cm] | Volume [cm^3] | Material used | Density [g/cm^3] | Mass [kg] | Unit Embodied Energy [MJ/kg]* | EE [MJ/kg]
