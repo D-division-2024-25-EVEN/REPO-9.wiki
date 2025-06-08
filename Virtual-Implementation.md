@@ -12,6 +12,7 @@
 ![Screenshot (170)](https://github.com/user-attachments/assets/ae23bee5-c7b9-49cd-bfb1-40097d5fa69f)
 ![Screenshot (171)](https://github.com/user-attachments/assets/fa8ab392-4f30-437a-801d-95f6f50fe051)
 ![Screenshot (174)](https://github.com/user-attachments/assets/20daae8e-5ad4-4efc-93bd-6c7670264c0e)
+![Screenshot (175)](https://github.com/user-attachments/assets/70e3d81f-203d-4162-9c48-c10ae5530d77)
 
 
 # 6.3 Circuit Diagram
