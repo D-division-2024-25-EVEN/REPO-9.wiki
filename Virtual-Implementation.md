@@ -16,7 +16,7 @@
 
 
 # 6.3 Circuit Diagram
-![circuit](https://github.com/user-attachments/assets/8dbd1125-0fdd-422e-a9c4-b3f8b8692fc5)
+![circuit diagram](https://github.com/user-attachments/assets/2f55bbeb-08a6-4109-acda-6146d345beea)
 
 # 6.4 FLOWCHART
 ![flowchart](https://github.com/user-attachments/assets/abef3e70-b217-45ac-894a-5b508062c833)
