@@ -1,6 +1,6 @@
 
 
-Motor Selection & Battery/Adapter Selection Calculation   [MSBS] [Actuator 1]
+# Motor Selection & Battery/Adapter Selection Calculation   [MSBS] [Actuator 1]
 --
 Sl. No. | Part | Length [cm] | Width [cm] | Height [cm] | Volume [cm^3] | Material used | Density [g/cm^3] | Mass [kg] | Force [N]** | Force [kg] | radius [cm] | Torque [kg-cm] | F.O.S. | Final Torque [kg-cm]
 --|--|--|--|--|--|--|--|--|--|--|--|--|--|--
@@ -13,13 +13,12 @@ total |   |   |   |   |   |   |   | 0.2276| 1.338|   | 1.25 | 0.1705 | 2
 
 From earlier calculations:
 
+
 * Final Torque required = 0.341 kg·cm
 
 * Type of system = Horizontal pulley with friction
 
 * Application type = Light load (0.2276 kg), continuous
-
-
 
 The 28BYJ-48 stepper motor is a justified choice for this horizontal pulley application due to:
 
@@ -31,12 +30,9 @@ The 28BYJ-48 stepper motor is a justified choice for this horizontal pulley appl
 
 * Matches system requirements (low load, low speed, precision)
 
-</body>
-
-</html>
 
 
-Embodied Energy Calculation
+# Embodied Energy Calculation
 --
 Sl. No. | Part | Length [cm] | Width [cm] | Height [cm] | Volume [cm^3] | Material used | Density [g/cm^3] | Mass [kg] | Unit Embodied Energy [MJ/kg]* | EE [MJ/kg]
 --|--|--|--|--|--|--|--|--|--|--
@@ -60,6 +56,3 @@ Sl. No. | Part | Length [cm] | Width [cm] | Height [cm] | Volume [cm^3] | Materi
 
 
 
-</body>
-
-</html>
