@@ -2,7 +2,7 @@
 
 ![WhatsApp Image 2025-05-14 at 13 48 00_17033946](https://github.com/user-attachments/assets/cf0e4bc5-318f-47e8-ae76-afd657c3b9e0)
 ![WhatsApp Image 2025-05-20 at 08 25 23_5c3af730](https://github.com/user-attachments/assets/ce96b867-8c33-437b-b175-985ac003ea85)
-
+![base drawing](https://github.com/user-attachments/assets/b94a02f2-d737-459f-9c59-eacee5b28468)
 ![Screenshot (173)](https://github.com/user-attachments/assets/e677277d-2486-401d-b693-3e3f6d87864a)
 
 # 6.2 3D Modelling
