@@ -16,8 +16,7 @@
 ![Screenshot (180)](https://github.com/user-attachments/assets/06b059cf-4796-4fc9-80cd-247a7c2a4d74)
 
 # Final Assembly
-![Screenshot (179)](https://github.com/user-attachments/assets/fad28da8-c21b-4708-8651-9260f3105165)
-
+![Screenshot (184)](https://github.com/user-attachments/assets/2f61d648-6713-4c6a-98fe-48484869e95d)
 # 6.3 Circuit Diagram
 ![circuit diagram](https://github.com/user-attachments/assets/2f55bbeb-08a6-4109-acda-6146d345beea)
 
