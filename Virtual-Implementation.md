@@ -4,6 +4,7 @@
 ![WhatsApp Image 2025-05-20 at 08 25 23_5c3af730](https://github.com/user-attachments/assets/ce96b867-8c33-437b-b175-985ac003ea85)
 ![base drawing](https://github.com/user-attachments/assets/b94a02f2-d737-459f-9c59-eacee5b28468)
 ![Screenshot (173)](https://github.com/user-attachments/assets/e677277d-2486-401d-b693-3e3f6d87864a)
+![rack and pinion srawing](https://github.com/user-attachments/assets/d9720e9f-b5cb-40c3-a30f-0c7882b46b99)
 
 # 6.2 3D Modelling
 ![Screenshot (167)](https://github.com/user-attachments/assets/473ac0b6-1dbe-491f-8a33-d16446b895fd)
