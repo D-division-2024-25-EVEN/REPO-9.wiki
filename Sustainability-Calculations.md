@@ -22,7 +22,7 @@ From earlier calculations:
 
 The 28BYJ-48 stepper motor is a justified choice for this horizontal pulley application due to:
 
-* Torque capability (3.2 kg·cm > 0.341 kg·cm)
+* Torque capability (0.35 kg·cm > 0.341 kg·cm)
 
 * Fine control of movement
 
